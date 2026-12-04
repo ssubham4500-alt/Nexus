@@ -1,0 +1,59 @@
+{
+  "settings": {
+    "index": {
+      "number_of_shards": 2,
+      "number_of_replicas": 1,
+      "similarity": {
+        "nexus_bm25": {
+          "type": "BM25",
+          "b": 0.75,
+          "k1": 1.2
+        }
+      },
+      "analysis": {
+        "analyzer": {
+          "nexus_text_analyzer": {
+            "type": "custom",
+            "tokenizer": "standard",
+            "filter": ["lowercase", "stop", "snowball"]
+          }
+        }
+      }
+    }
+  },
+  "mappings": {
+    "properties": {
+      "document_id": { "type": "keyword" },
+      "url": { "type": "keyword" },
+      "canonical_url": { "type": "keyword" },
+      "domain": { "type": "keyword" },
+      "title": {
+        "type": "text",
+        "analyzer": "nexus_text_analyzer",
+        "similarity": "nexus_bm25",
+        "boost": 3.0,
+        "fields": {
+          "raw": { "type": "keyword" }
+        }
+      },
+      "body_text": {
+        "type": "text",
+        "analyzer": "nexus_text_analyzer",
+        "similarity": "nexus_bm25",
+        "boost": 1.0
+      },
+      "description": {
+        "type": "text",
+        "analyzer": "nexus_text_analyzer",
+        "similarity": "nexus_bm25",
+        "boost": 1.5
+      },
+      "language": { "type": "keyword" },
+      "category": { "type": "keyword" },
+      "content_hash": { "type": "keyword" },
+      "crawled_at": { "type": "date" },
+      "last_modified": { "type": "date" },
+      "http_status": { "type": "integer" }
+    }
+  }
+}

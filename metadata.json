@@ -1,0 +1,6 @@
+{
+  "name": "NEXUS",
+  "description": "NEXUS independent web search engine with 24/7 FTS5 BM25 crawling, Deep Research via OpenRouter, Orbit Connect identity, and OpenSearch web integration",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

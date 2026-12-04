@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">NEXUS</string>
+    <string name="widget_search_label">NEXUS Search Bar</string>
+    <string name="widget_search_description">Frosted glass NEXUS search bar with Dino AI, Voice, and Deep Research.</string>
+    <string name="widget_hub_label">NEXUS Quick Hub</string>
+    <string name="widget_hub_description">Frosted glass NEXUS 4x2 hub with Search, Dino AI, Deep Research, Saved, Recents, and Trending.</string>
+    <string name="widget_search_hint">Search NEXUS</string>
+    <string name="widget_ai_mode">Dino AI</string>
+    <string name="widget_voice_search">Voice Search</string>
+    <string name="widget_deep_research">Research</string>
+    <string name="widget_saved">Saved</string>
+    <string name="widget_recents">Recents</string>
+    <string name="widget_trending_now">Trending now</string>
+</resources>

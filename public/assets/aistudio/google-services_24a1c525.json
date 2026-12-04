@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "522845405708",
+    "project_id": "shivonex-deep-research",
+    "storage_bucket": "shivonex-deep-research.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:522845405708:android:c9ef674ffdf2daedeea429",
+        "android_client_info": {
+          "package_name": "com.shivonex.shivonexsearch"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "522845405708-j16ptcdctcdk4ivn2svd0tsbup2k4vtl.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.shivonex.shivonexsearch",
+            "certificate_hash": "e6c59bc3171ae003cf25b0f15eb6bdb56fa3badc"
+          }
+        },
+        {
+          "client_id": "522845405708-m6h7k8n9rondijus0ccae35t89sdh5ir.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBj9_j_O4_yGnL_suMv3q9i2UtiL171VQ8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "522845405708-m6h7k8n9rondijus0ccae35t89sdh5ir.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

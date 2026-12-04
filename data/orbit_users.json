@@ -1,0 +1,15 @@
+[
+  {
+    "id": "usr_orbit_admin_01",
+    "email": "admin@nexus.search",
+    "displayName": "Orbit Pioneer",
+    "photoUrl": "https://api.dicebear.com/7.x/bottts/svg?seed=OrbitPioneer",
+    "role": "ADMIN",
+    "authProvider": "PASSWORD",
+    "passwordHash": "3fb4de57f75fcb8f286b04ee58c7e3147000b62435f644885844c57dfa82c25a4b6c223ec3515efd08d3d61cebcbdf5c12825512ece0e9a57b9ceb23dd94d877",
+    "salt": "4c7466ec80b7eb271998206f36f5b63e",
+    "emailVerified": true,
+    "createdAt": 1794909229892,
+    "lastActive": 1794909229892
+  }
+]
